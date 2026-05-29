@@ -1,5 +1,5 @@
 % Lucas Gulías Fernández - Script método Hardy Cross para vigas continuas
-% Estructuras y Construcciones Industriales: P Entregable 1
+% Estructuras y Construcciones Industriales: P3 Entregable 1
 clear
 clc
 
